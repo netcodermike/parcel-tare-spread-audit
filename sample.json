@@ -1,0 +1,52 @@
+{
+  "batches": [
+    {
+      "name": "Padded mailers",
+      "expectedGrams": 30,
+      "allowanceGrams": 2,
+      "readings": [
+        {
+          "id": "PM-01",
+          "grams": 29.5
+        },
+        {
+          "id": "PM-02",
+          "grams": 30
+        },
+        {
+          "id": "PM-03",
+          "grams": 32.25
+        },
+        {
+          "id": "PM-04",
+          "grams": 27.8
+        }
+      ]
+    },
+    {
+      "name": "Flat boxes",
+      "expectedGrams": 75,
+      "allowanceGrams": 1.5,
+      "readings": [
+        {
+          "id": "FB-01",
+          "grams": 73.5
+        },
+        {
+          "id": "FB-02",
+          "grams": 75
+        },
+        {
+          "id": "FB-03",
+          "grams": 76.5
+        }
+      ]
+    },
+    {
+      "name": "Unweighed sleeves",
+      "expectedGrams": 12,
+      "allowanceGrams": 1,
+      "readings": []
+    }
+  ]
+}
